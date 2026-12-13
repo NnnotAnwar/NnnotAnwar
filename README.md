@@ -24,6 +24,11 @@ My goal is to bridge the gap between business strategy and technical execution, 
 ![Anuar's GitHub stats](https://github-readme-stats.vercel.app/api?username=NnnotAnwar&show_icons=true&theme=dark)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=NnnotAnwar&layout=compact&theme=dark)
 
+## Support
+If my work has helped you, you can buy me a coffee ☕
+
+<a href="https://buymeacoffee.com/anwar_kk"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-anwar__kk-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy me a coffee"></a>
+
 ## Contacts
 - **Telegram**: [@anwar_kk](https://t.me/anwar_kk)
 - **Discord**: @anwarnnnot
