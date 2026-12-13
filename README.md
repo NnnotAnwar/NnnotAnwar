@@ -46,4 +46,5 @@ If my work has helped you, you can buy me a coffee ☕
 
 ## Projects
 
-- **Planuj-Smeny app**: A modern, cross-platform shift management application built for employees and managers. This app provides real-time updates on active shifts, colleague presence, and location-based check-ins.  
+- **[Shiftella](https://shiftella.app)**: A modern, cross-platform shift management application built for employees and managers. This app provides real-time updates on active shifts, colleague presence, and location-based check-ins.
+- **[anwar.os](https://anwar-os.com)**: My personal site and operating system for tasks, notes and projects.  
